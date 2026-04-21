@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+streamlit
+pandas
+numpy
+scikit-learn
+sentence-transformers
+transformers
+torch
+datasets
+tqdm
+joblib
+pytest

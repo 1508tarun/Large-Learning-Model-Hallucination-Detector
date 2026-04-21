@@ -1,0 +1,11 @@
+context,answer,label
+earth revolves around sun,earth revolves around sun once a year,0
+water boils at 100 c at sea level,water boils at 50 c at sea level,1
+india capital is new delhi,the capital of india is new delhi,0
+humans have two lungs,humans have five lungs,1
+python is a programming language,python is used for coding,0
+moon is made of cheese,moon is made of rock and dust,1
+plants need sunlight,plants require sunlight for photosynthesis,0
+the pacific is largest ocean,atlantic is largest ocean,1
+2+2 equals 4,2+2 equals 4,0
+earth has one moon,earth has three moons,1
